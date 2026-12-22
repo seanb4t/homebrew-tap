@@ -4,21 +4,21 @@ cask "engram" do
 
   on_macos do
     on_arm do
-      sha256 "dd0635c6fbb4b7ed8def6e0be659413673419d847caa8f706225864f99fe9c21"
+      sha256 "8b083cf523b94902cb95bf31abe23f9b2bc517784de927b7c243c0d6aa236912"
       url "https://github.com/seanb4t/engram/releases/download/v#{version}/engram_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "dd3b36ad23b6afcfe27c2fd4965103f9bce2a53df2c648ee9e17445eab3339c1"
+      sha256 "b098efede9422068353e2d56bbe4fdaf47b2a1fe0247cac08393afe577e0bd5b"
       url "https://github.com/seanb4t/engram/releases/download/v#{version}/engram_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "cad0a37855c9d35201dba3588b176732b06efb70ba1e0687cd2903c85ba0c3f0"
+      sha256 "daa29925e27fb606639134628d001d72f2cf47503ee6b84701b186a02df04836"
       url "https://github.com/seanb4t/engram/releases/download/v#{version}/engram_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "573276bcc7d76cd461c27c2a6ed7ccc3a324fde54f1e77fa9fc2a05c3f1e2841"
+      sha256 "15690c9017e5d28d9f658deb8838d54ebaebeda5b43cc41be9e73e5c631f93f2"
       url "https://github.com/seanb4t/engram/releases/download/v#{version}/engram_#{version}_linux_amd64.tar.gz"
     end
   end
